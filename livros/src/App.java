@@ -35,25 +35,33 @@ public class App {
     livro4.exibirlivro();    
     
     
-
+    System.out.println("----------------------");
     editora1.exibirEditora();
+    System.out.println("----------------------");
     editora2.exibirEditora();   
     
-
+    System.out.println("----------------------");
     autor1.exibirAutor();
+    System.out.println("----------------------");
     autor2.exibirAutor();   
    
-
+    System.out.println("----------------------");
     capa1.exibirTipoCapa();
+    System.out.println("----------------------");
     capa2.exibirTipoCapa();
     
-
+    System.out.println("----------------------");
     capa1.pesquisar();
+    System.out.println("----------------------");
     capa2.pesquisar();
 
+    System.out.println("----------------------");
     livro1.salvar();
+    System.out.println("----------------------");
     livro2.pesquisar(); 
+    System.out.println("----------------------");
     livro3.excluir();
+    System.out.println("----------------------");
     livro4.alterar("Matar a Saudade - Edição Especial", "Um romance emocionante sobre amor, perda e redenção", 4, 2, 2021, 400);
 
     }
